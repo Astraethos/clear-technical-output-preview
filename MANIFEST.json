@@ -1,0 +1,29 @@
+{
+  "build": "public-preview-2026-12-27-rc3",
+  "sha256": {
+    ".gitattributes": "74f066599d3fe2817756c3e532a869d370d4294c5c0a188487da2855f9b2378e",
+    ".gitignore": "6ea88f2f3531f70d2c55e2a91922a9da9f921c1e50736e0e83cec7463468a783",
+    "CONTRIBUTING.md": "b7f0f276ea506c3ce4a0b94620e3bedb05079c8ff3ea37553eea80ad4a560e6e",
+    "LICENSE": "28a83394eececb41a3fd8ea5d89b452478df4bc3708cb509357f64ee01133265",
+    "README.md": "b37c8c8c8e419b1ead2432396bcdf1c6c81913578dd6eb958159256e37f5e027",
+    "SOURCES.md": "975f2afb21ea010e0394117f99152de834abefdea672b4d472172ec8a1370c6f",
+    "VERSION": "93f893b9b51cd2ee055332a64d4656e5bbbb652788acbaeaa7d1a6b32099d23f",
+    "docs/VALIDATION.md": "f1c931db01901f30b3a5428d800ed539951043f0e0335b46c45c7f0105a1a509",
+    "evaluation/SMOKE-RESULTS.template.json": "7dd1a17ae297e51c6b50f5bc5a794c1999e9b7646c45c61b95a8c6ac8d563f7a",
+    "evaluation/SMOKE.md": "e898dbb361b738e1a9388dd97063181a1505f207f9c5bff87a85e7da42d1c48c",
+    "examples/reported-results.md": "c5616d2f0f977799ab95a9d436af4caf18b20b849969a944114898a763a894c3",
+    "release.json": "857192d087ded0cfd7de0688a3c84a680b1d66ccde03eaed8db8499330a58a27",
+    "skills/clear-technical-output/SKILL.md": "e97925edcf9e84d52abfb112dab29969fdd1dde7467a4d3495887cf6d4ae0561",
+    "skills/clear-technical-output/agents/openai.yaml": "88742239446937b45a97d6f99d6a11b3490dbaf4c4ebd5e3fc929063f70aae37",
+    "skills/clear-technical-output/references/core-rules.md": "19bebeb1843202dcdc60342c7d585489a120e28ce439cf1bcc2cd8de9c2974e1",
+    "skills/clear-technical-output/references/document-modes.md": "b32d544f6de9ff966ab94ccca8b2fd77919f2c59e8ab8e1297608cbff266ec95",
+    "skills/clear-technical-output/references/final-quality-gates.md": "eabe5f86dac909c34bf01f9b84e5a4c1909aa7de9c838540cd2bdf0691207335",
+    "skills/clear-technical-output/references/merge-records.md": "3c543425d9d81ded5cadf9982c8e4d32a8aacb30edd47aa283d8946e5168ae23",
+    "standards/clear-technical-documentation-standard.md": "c798cebe411ec52fe094d4ba4e2f5e231769689afa6ccce5719890344802eac1",
+    "standards/github-merge-extended-description-standard.md": "572813cb7ee3a5b1b0b98c099fe5c7f8875ff6349182f333ae371dd1857327aa",
+    "tests/test_tools.py": "dc197eb3d04abf8ae8969aa619674586fb24a095ed94a7476c26ff701bf6f4dc",
+    "tools/export_standards.py": "324e29a6439dc14cf181a92bfad8dd11c004903015f2fb389dce2cb620bbabf7",
+    "tools/install_skill.py": "9865c64db8d2a3bbfed07e06d2d78b6ecce632907fc8b68f955903df39fd8519",
+    "tools/verify.py": "fae2bc4cd8171578bae16819042ca3c360b3414263bbf581a03c47c0dd7b35c2"
+  }
+}

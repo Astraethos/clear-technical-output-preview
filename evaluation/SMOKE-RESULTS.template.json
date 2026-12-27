@@ -1,0 +1,44 @@
+{
+  "status": "not_run",
+  "codex_version": null,
+  "model_requested": null,
+  "model_observed": null,
+  "cases": [
+    {
+      "id": "smoke-01",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    },
+    {
+      "id": "smoke-02",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    },
+    {
+      "id": "smoke-03",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    },
+    {
+      "id": "smoke-04",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    },
+    {
+      "id": "smoke-05",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    },
+    {
+      "id": "smoke-06",
+      "result": "not_run",
+      "output_path": null,
+      "observations": []
+    }
+  ]
+}

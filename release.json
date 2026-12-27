@@ -1,0 +1,17 @@
+{
+  "candidate_version": "0.1.0-rc.3",
+  "build_id": "public-preview-2026-12-27-rc3",
+  "license": "MIT",
+  "design_state": "public_preview_candidate",
+  "public_release": "not_yet_authorized",
+  "native_smoke": {
+    "scope": "three bounded local Codex cases on byte-identical six skill files",
+    "model": "GPT-6.2 Sol",
+    "effort": "High",
+    "review": "PASS",
+    "write": "PASS",
+    "merge": "PASS"
+  },
+  "comparative_pilot": "not_established_for_this_preview",
+  "stable_promotion": "not_authorized"
+}
